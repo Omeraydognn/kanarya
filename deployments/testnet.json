@@ -1,0 +1,50 @@
+{
+  "AlarmHub": "0x9cDc1BA5421B1CD7192651DEd5525394bf079677",
+  "AnomalyOracle": "0x9B139D051418E6381045A1aCc123268427A814Cf",
+  "Bls12381Canary": "0x299759Dc3eBEe3F2e965747bbAA368Db9Fba4016",
+  "Bn254Canary": "0x0334698bAA8E585d51DBc6d58e7E12Cf920F9A4C",
+  "BreakMarketFactory": "0xc5f2Fe21Be8CF560Bef42D2e8cDF38aa209e22c2",
+  "GuardedVault": "0x9c9b013364F2BbAC9C6AeCEe507b5A59eA3DcB9f",
+  "HoneypotRegistry": "0x6f29210a75CCe43bb314A84758AF449FA49D30D6",
+  "P256Canary": "0x3B2be89aDd61Ae6Fae168523A8875F5b0429A888",
+  "Rsa2048Canary": "0xAeD264288eC9AfC8F13376d6c67B3051d72b5f89",
+  "Secp256k1Canary": "0x242D1fE90F3Dc716f3fFbcc48232887e7Ee9C7D5",
+  "chainId": 10143,
+  "demoMode": true,
+  "deployBlock": 85489448,
+  "deployer": "0x6e73988a7866DFF60Aee713fe911030a942ff1De",
+  "graduated": [
+    {
+      "id": 1,
+      "round": 0,
+      "bits": 32,
+      "pubKey": "0xb48b24122dda58102455e314cc0427d4a0ed5336c71321107df9f798067a6c38032dff34d96e5441f7ac8781fc1de901dedeb9e1f2d317fbca49dc938b0cce5f"
+    },
+    {
+      "id": 2,
+      "round": 1,
+      "bits": 40,
+      "pubKey": "0x483b4d7dfaddb0f7338066e19fbc8da944999ada34d09102b273482e11985f95728e51851c387af515e744fa150abb9933aed4864c140bed75619b226a61f1bf"
+    },
+    {
+      "id": 3,
+      "round": 2,
+      "bits": 44,
+      "pubKey": "0x171791834ddcf7f0fe12394005087e200ab49599b77423fb8ec130678705a6b87eed3ba9787ca4bad9956a9f9484c1d582ca58eff15d9407753fbdbaeaf70ba8"
+    },
+    {
+      "id": 4,
+      "round": 3,
+      "bits": 64,
+      "pubKey": "0x26e47a306a417b1b8be130baaf9720c3468fa5c3c1b55eb72f16761d16b4d7b9d434734a8d99e3713eaad30e1a7d33d44b8d6a890ea7fce6124690401c256512"
+    }
+  ],
+  "fullStrengthSeedText": "KANARYA secp256k1 full-strength canary #0 / Monad / 2026-12-05",
+  "weakBits": 40,
+  "worldStartBlock": 85491148,
+  "whale": "0x53b2309c6Eb2FD1AD61b7687dccAeE2f40E4db48",
+  "deployBlockHash": "0x23092419a9df7059866cc6aa8d3928b2eced308df3cbb482e5a3a3e3abfc60a2",
+  "honeypotRoot": "0xa88256ac6afee7e331d94e55efe32865f342f579ef98d3a36a7a1f7750c98eff",
+  "honeypotCount": 3,
+  "RotatingKeyAccount": "0x3f89bad402dec3bb3835ace994564c953927d864"
+}

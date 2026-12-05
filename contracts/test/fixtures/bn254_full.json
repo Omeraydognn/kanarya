@@ -1,0 +1,9 @@
+{
+  "scheme": "BN254",
+  "kind": "full-strength",
+  "seedText": "KANARYA BN254 full-strength canary #0 / Monad / 2026-12-05",
+  "seed": "0x1971aea080db39632ce3cc36958bb489201c4c6df68a6ca7e952490e54cb8bda",
+  "counter": 3,
+  "x": "0x0e7cf4c48906237d77fa0f6d9e3e67aee484f0283c4c05260984030ab1e98850",
+  "y": "0x054f7c525460992a5bf2d0d78e7f926d028a2546d37883d40c33b00f12ad8ad8"
+}

@@ -1,0 +1,26 @@
+[package]
+name = "kanarya-tss"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+base64 = "0.22"
+cggmp21 = { version = "0.6.4", features = ["curve-secp256k1"] }
+clap = { version = "4.6.10", features = ["derive"] }
+crypto_box = { version = "0.9.1", features = ["chacha20"] }
+ed25519-dalek = { version = "2.1", features = ["rand_core", "zeroize"] }
+futures = "0.3.34"
+generic-ec = { version = "0.4", features = ["curve-secp256k1"] }
+hex = "0.4.3"
+round-based = { version = "0.4", features = ["derive"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.10"
+sha3 = "0.10"
+tokio = { version = "1.54.1", features = ["full"] }
+zeroize = "1.9.2"
+rand_core = { version = "0.6", features = ["getrandom"] }
+
+[profile.release]
+opt-level = 3

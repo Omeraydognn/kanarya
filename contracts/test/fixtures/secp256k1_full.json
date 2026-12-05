@@ -1,0 +1,10 @@
+{
+  "scheme": "SECP256K1",
+  "kind": "full-strength",
+  "seedText": "KANARYA secp256k1 full-strength canary #0 / Monad / 2026-12-05",
+  "seed": "0x432e291b59280a0f69f539ede9f7e8362793ccf8f2ea373d1b9909d4977acf9d",
+  "counter": 5,
+  "x": "0xad82f991a21783da0be66c1018f775537f2126509dab81e9b20bed98a5413b81",
+  "y": "0x9f9936d8a09f54af760ae4de43a8b37e99fbab750d5839169fa0f2ddcd89e516",
+  "address": "0xf4ef98c434f54559d5d24ff961b03ec036100ce7"
+}

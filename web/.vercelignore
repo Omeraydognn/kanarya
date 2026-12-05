@@ -1,0 +1,5 @@
+.env.local
+.env
+.next
+.next-prod
+node_modules

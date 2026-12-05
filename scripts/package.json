@@ -1,0 +1,19 @@
+{
+  "name": "kanarya-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Off-chain tooling for KANARYA: keygen, ceremony simulation, watcher, attacker (DEMO), exposure measurement.",
+  "scripts": {
+    "test": "node --test lib/*.test.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.9.0",
+    "@noble/hashes": "^1.8.0",
+    "@openzeppelin/merkle-tree": "^1.0.8",
+    "@scure/bip32": "^1.7.0",
+    "@scure/bip39": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "viem": "^2.31.0"
+  }
+}

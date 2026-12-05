@@ -1,0 +1,15 @@
+{
+ "source": "viem serializeTransaction (unsigned) + keccak256",
+ "tx": {
+  "chainId": "10143",
+  "nonce": "1",
+  "maxPriorityFeePerGas": "2000000000",
+  "maxFeePerGas": "102000000000",
+  "gas": "21000",
+  "to": "0x6e73988a7866DFF60Aee713fe911030a942ff1De",
+  "value": "1234567890123456789",
+  "data": "0x"
+ },
+ "unsigned": "0x02f282279f0184773594008517bfac7c00825208946e73988a7866dff60aee713fe911030a942ff1de88112210f47de9811580c0",
+ "sighash": "0x3c116ec8e284c2c59529a548792a9ce3bdc1e83c86f895f20decf8f7557545ec"
+}

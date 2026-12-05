@@ -1,0 +1,26 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc_version = "0.8.28"
+evm_version = "prague"
+optimizer = true
+optimizer_runs = 200
+via_ir = false
+fs_permissions = [{ access = "read-write", path = "../deployments" }, { access = "read", path = "../demo-keys" }, { access = "read", path = "./test/fixtures" }]
+remappings = [
+  "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+  "forge-std/=lib/forge-std/src/",
+]
+
+[profile.default.fuzz]
+runs = 256
+
+[rpc_endpoints]
+monad_testnet = "https://testnet-rpc.monad.xyz"
+local = "http://127.0.0.1:8545"
+
+# Monad charges for the gas LIMIT, not gas used: always pass explicit --gas-limit
+# (or rely on the per-script values in script/*.s.sol) when broadcasting to Monad.

@@ -1,0 +1,917 @@
+{
+  "network": "mainnet",
+  "chainId": 143,
+  "block": "127993779",
+  "measuredAt": "2026-12-04T23:23:43.017Z",
+  "blocksScanned": 300,
+  "txsScanned": 20836,
+  "addressesSeen": 852,
+  "sampled": 150,
+  "exposedAccounts": 150,
+  "exposedShare": 1,
+  "totalSampledMON": "298077255.911869900861072314",
+  "exposedMON": "298077255.911869900861072314",
+  "method": "Sample: addresses seen in recent blocks, top by balance, EOAs only; exposed = nonce > 0 (public key recoverable).",
+  "top": [
+    {
+      "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+      "balance": "114857715.182924452430485122",
+      "balanceWei": "114857715182924452430485122",
+      "nonce": 39504
+    },
+    {
+      "address": "0x93228d328c9c74c2bfe9f97638bbb5ef322f2bd5",
+      "balance": "72207361.406847549825992144",
+      "balanceWei": "72207361406847549825992144",
+      "nonce": 759
+    },
+    {
+      "address": "0xf667d41366487a685900a2b6cb05cb0bc3e88c40",
+      "balance": "25693011.159610045811199961",
+      "balanceWei": "25693011159610045811199961",
+      "nonce": 23552
+    },
+    {
+      "address": "0x8197f5ea52784aae9604982c7cfb3292c4df1e23",
+      "balance": "22132588.852139262626789859",
+      "balanceWei": "22132588852139262626789859",
+      "nonce": 3681
+    },
+    {
+      "address": "0xfc08db693d20f8f5de32ac93816fa0ec2d6a221d",
+      "balance": "14762758.222909573878244825",
+      "balanceWei": "14762758222909573878244825",
+      "nonce": 33619
+    },
+    {
+      "address": "0x1bd071967da4226aa4138a789f44af0cff3f1b97",
+      "balance": "11813862.250839561403363086",
+      "balanceWei": "11813862250839561403363086",
+      "nonce": 760
+    },
+    {
+      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+      "balance": "9223203.562727183643226712",
+      "balanceWei": "9223203562727183643226712",
+      "nonce": 5579
+    },
+    {
+      "address": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+      "balance": "8888364.908190127555499223",
+      "balanceWei": "8888364908190127555499223",
+      "nonce": 749905
+    },
+    {
+      "address": "0x4d35d67bc675273efde3c600e4e601f1c5cfec36",
+      "balance": "6982429.96986637781258214",
+      "balanceWei": "6982429969866377812582140",
+      "nonce": 8212
+    },
+    {
+      "address": "0x1241f44bfa102ab7386c784959bae3d0fb923734",
+      "balance": "3000930.081207581440481387",
+      "balanceWei": "3000930081207581440481387",
+      "nonce": 4041967
+    },
+    {
+      "address": "0x0fbaffb5eca306f639105fef56669cbc2904a241",
+      "balance": "1400020.2088778739028",
+      "balanceWei": "1400020208877873902800000",
+      "nonce": 14727
+    },
+    {
+      "address": "0xc49ea4627b954301ddfe40132113af587ff467f1",
+      "balance": "1200000.097858",
+      "balanceWei": "1200000097858000000000000",
+      "nonce": 402
+    },
+    {
+      "address": "0xb0f05ee6cddf2f8b6e13c05bd7516f4bf9f03144",
+      "balance": "520167.654372757929290942",
+      "balanceWei": "520167654372757929290942",
+      "nonce": 448044
+    },
+    {
+      "address": "0xd9f51b1e2a2f2b900a15096b9f7e077a7c8a64d6",
+      "balance": "436595.284064130534464897",
+      "balanceWei": "436595284064130534464897",
+      "nonce": 1782186
+    },
+    {
+      "address": "0x037866536808a004b602c9cae636172be3dc771a",
+      "balance": "427272.028946597605458076",
+      "balanceWei": "427272028946597605458076",
+      "nonce": 4893
+    },
+    {
+      "address": "0xb42f812a44c22cc6b861478900401ee759ebead6",
+      "balance": "399365.445231345676551655",
+      "balanceWei": "399365445231345676551655",
+      "nonce": 623500
+    },
+    {
+      "address": "0xc066ac5d385419b1a8c43a0e146fa439837a8b8c",
+      "balance": "397804.169161040241208662",
+      "balanceWei": "397804169161040241208662",
+      "nonce": 623067
+    },
+    {
+      "address": "0xb01caea8c6c47bbf4f4b4c5080ca642043359c2e",
+      "balance": "397491.714807929824735408",
+      "balanceWei": "397491714807929824735408",
+      "nonce": 623406
+    },
+    {
+      "address": "0xc0f089e71806526f3e59e53f9a0956f61404e2de",
+      "balance": "386243.2153690390592152",
+      "balanceWei": "386243215369039059215200",
+      "nonce": 10660737
+    },
+    {
+      "address": "0xa75af4e7e040573872b878ac53cabe45afef4436",
+      "balance": "207495.644788990158342156",
+      "balanceWei": "207495644788990158342156",
+      "nonce": 95
+    },
+    {
+      "address": "0x19898a2c547b2eef38ecc330d69f92a96c3ff32a",
+      "balance": "158170.483853744264246209",
+      "balanceWei": "158170483853744264246209",
+      "nonce": 49949906
+    },
+    {
+      "address": "0x2a1434cfb0b03150801bef9217a73c34c1a3bb94",
+      "balance": "139357.391129746889907851",
+      "balanceWei": "139357391129746889907851",
+      "nonce": 4975814
+    },
+    {
+      "address": "0xa86813423b88444a81020cc63da12ca498b45a95",
+      "balance": "133725.653931778643051157",
+      "balanceWei": "133725653931778643051157",
+      "nonce": 4113
+    },
+    {
+      "address": "0x84d68e0517047d8a905c79a280a9b7ab8a081a49",
+      "balance": "97027.96434873371528",
+      "balanceWei": "97027964348733715280000",
+      "nonce": 1345177
+    },
+    {
+      "address": "0x03d612bc94022bd3e3a582ab6454c5c9a42a4923",
+      "balance": "78398.078510879731919238",
+      "balanceWei": "78398078510879731919238",
+      "nonce": 101274
+    },
+    {
+      "address": "0x28f64a62ab3b284d667115cf66782b094f412eec",
+      "balance": "78174.489807662392661147",
+      "balanceWei": "78174489807662392661147",
+      "nonce": 50573251
+    },
+    {
+      "address": "0xcca215d1dd949a54ab7c9ef3e44ed09d4ba78e61",
+      "balance": "68554.609638090289419878",
+      "balanceWei": "68554609638090289419878",
+      "nonce": 19712346
+    },
+    {
+      "address": "0xb2a4f1bad77e38245761164853bb5fe2d72e0844",
+      "balance": "68277.835606",
+      "balanceWei": "68277835606000000000000",
+      "nonce": 1
+    },
+    {
+      "address": "0x25ac3215b15640c636780b5e14bef37c29b9ebcd",
+      "balance": "65762.84469100043295",
+      "balanceWei": "65762844691000432950000",
+      "nonce": 995056
+    },
+    {
+      "address": "0xf8ffd53c7aa3db3ee55524cc17b568b3db161fcb",
+      "balance": "61581.077858",
+      "balanceWei": "61581077858000000000000",
+      "nonce": 53
+    },
+    {
+      "address": "0x1cb40ea41de6f08e8ee9be4d085874ca2cb9d47a",
+      "balance": "59715.741749610214734453",
+      "balanceWei": "59715741749610214734453",
+      "nonce": 994985
+    },
+    {
+      "address": "0xcdfd9cf4bc59bd24a5305ca349ef314e6f2e3e69",
+      "balance": "50361.391965765600311667",
+      "balanceWei": "50361391965765600311667",
+      "nonce": 3755740
+    },
+    {
+      "address": "0x4ea043757f7d2e0b386b26e57633ed97863ff63d",
+      "balance": "49147.558674984446582565",
+      "balanceWei": "49147558674984446582565",
+      "nonce": 65904805
+    },
+    {
+      "address": "0x34474b806a00f9bda991f80157f3eb7ebdab6cfe",
+      "balance": "48961.769921617422815",
+      "balanceWei": "48961769921617422815000",
+      "nonce": 670807
+    },
+    {
+      "address": "0xd034bd219c29c7392277ae3acc6f670de1295938",
+      "balance": "48460.960233898197135133",
+      "balanceWei": "48460960233898197135133",
+      "nonce": 4357591
+    },
+    {
+      "address": "0xf8a319bcd9fff599c191f30eb7b2c876067cb2ad",
+      "balance": "46118.620052783830541136",
+      "balanceWei": "46118620052783830541136",
+      "nonce": 3057147
+    },
+    {
+      "address": "0x71903201b9b2ded4531aca9a32374fe2a65cfe18",
+      "balance": "45888.032692149547833937",
+      "balanceWei": "45888032692149547833937",
+      "nonce": 3013074
+    },
+    {
+      "address": "0xd8802a08b68aebd5ae04a168a56dc4a8a010cc7a",
+      "balance": "45511.642668246657991283",
+      "balanceWei": "45511642668246657991283",
+      "nonce": 4663562
+    },
+    {
+      "address": "0x38bfa248318b116bc4e3edcdb4f2b87d055e83a8",
+      "balance": "44291.548706839289882943",
+      "balanceWei": "44291548706839289882943",
+      "nonce": 11451504
+    },
+    {
+      "address": "0xcef5bee1e5436b658c2307711654ca42d1570e5f",
+      "balance": "42979.840846153645719393",
+      "balanceWei": "42979840846153645719393",
+      "nonce": 2966145
+    },
+    {
+      "address": "0x92872548f6cfba62c89cfb1aa0f53069f6652cc9",
+      "balance": "42876.562973661797229035",
+      "balanceWei": "42876562973661797229035",
+      "nonce": 3267520
+    },
+    {
+      "address": "0x18188d40c61106153b5b2301393ef867b6404537",
+      "balance": "40077.641572329446396031",
+      "balanceWei": "40077641572329446396031",
+      "nonce": 175
+    },
+    {
+      "address": "0x730f4aafcda6ee940539ea33368021daf5547c45",
+      "balance": "39052.140333654656556019",
+      "balanceWei": "39052140333654656556019",
+      "nonce": 4802199
+    },
+    {
+      "address": "0x3f17f5dd8f1d24c45f8e0583f4012cd3f158ecc4",
+      "balance": "37911.070243178700411343",
+      "balanceWei": "37911070243178700411343",
+      "nonce": 4994891
+    },
+    {
+      "address": "0xae43347190ac64e77da9575fdcefd9db3085ce05",
+      "balance": "37505.211711353326371381",
+      "balanceWei": "37505211711353326371381",
+      "nonce": 3775743
+    },
+    {
+      "address": "0xcc91a5f1ff38f035900ac3b496a57e02ed76ef60",
+      "balance": "37350.027622400425256994",
+      "balanceWei": "37350027622400425256994",
+      "nonce": 1966730
+    },
+    {
+      "address": "0x8305e2d6415c95078713456d1c3295aad566b360",
+      "balance": "36716.560693138259694014",
+      "balanceWei": "36716560693138259694014",
+      "nonce": 4171852
+    },
+    {
+      "address": "0xf1ec7d8cf2e2bb3c270e09740ef9ae9cfccad699",
+      "balance": "36289.99431246235517422",
+      "balanceWei": "36289994312462355174220",
+      "nonce": 4792476
+    },
+    {
+      "address": "0x83b8950bba6e5c37ac185007a6b87a655f2ff59b",
+      "balance": "34991.120131986836634938",
+      "balanceWei": "34991120131986836634938",
+      "nonce": 1937083
+    },
+    {
+      "address": "0x6843e9d53af732985e9af951f7f167ecec3a9fb0",
+      "balance": "30274.284358232454512198",
+      "balanceWei": "30274284358232454512198",
+      "nonce": 15735
+    },
+    {
+      "address": "0x5d51c06d1d3442cc1b405fdf051f2e117942a38f",
+      "balance": "28995.9155089524085",
+      "balanceWei": "28995915508952408500000",
+      "nonce": 1999650
+    },
+    {
+      "address": "0x6ab69b482987b0ba1f1c96bdbdc192a80cb09132",
+      "balance": "28085.250604722507072036",
+      "balanceWei": "28085250604722507072036",
+      "nonce": 1971167
+    },
+    {
+      "address": "0x76d192ef4c6c44892b180472e18adb64444b3745",
+      "balance": "28007.5250933138075",
+      "balanceWei": "28007525093313807500000",
+      "nonce": 2020809
+    },
+    {
+      "address": "0x014b87963fbce3b78421f18d650be7160bf768b7",
+      "balance": "24674.127841586874056576",
+      "balanceWei": "24674127841586874056576",
+      "nonce": 158987
+    },
+    {
+      "address": "0xcec9c6baf6030fdaa57154ac2b1e5033239c2307",
+      "balance": "24643.708775125048277349",
+      "balanceWei": "24643708775125048277349",
+      "nonce": 1887095
+    },
+    {
+      "address": "0xb2ceab46a5fe2084103b0bc09b5514c39317bc6a",
+      "balance": "24103.905129253342696846",
+      "balanceWei": "24103905129253342696846",
+      "nonce": 1600191
+    },
+    {
+      "address": "0x7063e527c9c6492a497174b6095e7a65dfb893de",
+      "balance": "23419.169465913637609776",
+      "balanceWei": "23419169465913637609776",
+      "nonce": 4393942
+    },
+    {
+      "address": "0x373c44d2b94174857cc2e779eda19510397c2173",
+      "balance": "23316.951410714335107452",
+      "balanceWei": "23316951410714335107452",
+      "nonce": 114159
+    },
+    {
+      "address": "0x196fba8b199c950956e54d45c848456fc2131958",
+      "balance": "23064.40082539481454549",
+      "balanceWei": "23064400825394814545490",
+      "nonce": 18
+    },
+    {
+      "address": "0xd5e707e41752bb4c578d2fd7ce8afcfd8eeece1a",
+      "balance": "22782.798485230234753529",
+      "balanceWei": "22782798485230234753529",
+      "nonce": 114539
+    },
+    {
+      "address": "0x997f7fca64a90aa9837fb016292f06111dbd6820",
+      "balance": "21171.964757169309890493",
+      "balanceWei": "21171964757169309890493",
+      "nonce": 4248965
+    },
+    {
+      "address": "0xbf8d4e6cd9e0b76586c3e8466d577900b5c72fd8",
+      "balance": "20670.401547162001786206",
+      "balanceWei": "20670401547162001786206",
+      "nonce": 114325
+    },
+    {
+      "address": "0x93f18991cc509df692ab7ecb9de65fc8a0155d19",
+      "balance": "20246.6147254380505",
+      "balanceWei": "20246614725438050500000",
+      "nonce": 1966578
+    },
+    {
+      "address": "0x3d5fc285a8826c2129e351d19b5f87979881aa0c",
+      "balance": "20224.628857934206900246",
+      "balanceWei": "20224628857934206900246",
+      "nonce": 139367
+    },
+    {
+      "address": "0xc66549986d474e27d1fc3c55f9475bc23a25635f",
+      "balance": "20188.430449452780918848",
+      "balanceWei": "20188430449452780918848",
+      "nonce": 4077395
+    },
+    {
+      "address": "0xc777cfb3bccc2f1d3049845d62639c769dff243d",
+      "balance": "20045.730465849196",
+      "balanceWei": "20045730465849196000000",
+      "nonce": 1971354
+    },
+    {
+      "address": "0xd4a633b05271fdc1dae406d97bdd159d16543ced",
+      "balance": "19734.162299847878078381",
+      "balanceWei": "19734162299847878078381",
+      "nonce": 2698245
+    },
+    {
+      "address": "0x1b1239460402c45d047fab43885fa56be0eb172e",
+      "balance": "19725.610168643167255093",
+      "balanceWei": "19725610168643167255093",
+      "nonce": 182380
+    },
+    {
+      "address": "0x56ddef94bb00e9d4df191b016b7394bbbefaf11c",
+      "balance": "19720.063021589386249775",
+      "balanceWei": "19720063021589386249775",
+      "nonce": 183609
+    },
+    {
+      "address": "0xf1f02c07844933f72240062038a9037c5c6bf9e9",
+      "balance": "19715.500496887878404657",
+      "balanceWei": "19715500496887878404657",
+      "nonce": 2566002
+    },
+    {
+      "address": "0x2678318bf44e1790a4a838d0ac55f3ce54f18886",
+      "balance": "19706.875683758663735607",
+      "balanceWei": "19706875683758663735607",
+      "nonce": 2673021
+    },
+    {
+      "address": "0x956588266300d59809df449ffa722ae5db19aa94",
+      "balance": "19700.603397103852440943",
+      "balanceWei": "19700603397103852440943",
+      "nonce": 181986
+    },
+    {
+      "address": "0xf380bf747b61ced8afb949337acb23e0aa4043ec",
+      "balance": "19685.354633791693536951",
+      "balanceWei": "19685354633791693536951",
+      "nonce": 2755283
+    },
+    {
+      "address": "0xf970aad06fc3fec30d842d53522109c36fd6e1cf",
+      "balance": "19661.291445574574253386",
+      "balanceWei": "19661291445574574253386",
+      "nonce": 182886
+    },
+    {
+      "address": "0x0ebeeae6a03a08d30e48bdd775d38032a7f20411",
+      "balance": "19652.696287527954098199",
+      "balanceWei": "19652696287527954098199",
+      "nonce": 181283
+    },
+    {
+      "address": "0x06a9aa22fd3ca2377dc6837168509bc3ae04384a",
+      "balance": "19382.57380115424775",
+      "balanceWei": "19382573801154247750000",
+      "nonce": 282835
+    },
+    {
+      "address": "0xfeaac7f7b6f8e116beb8845ebbf6e9c4c43abace",
+      "balance": "19081.86145975759345258",
+      "balanceWei": "19081861459757593452580",
+      "nonce": 139444
+    },
+    {
+      "address": "0x50ba92cf3bc9691bd4b89266c8e67baf1340272a",
+      "balance": "18645.675809242137539822",
+      "balanceWei": "18645675809242137539822",
+      "nonce": 159150
+    },
+    {
+      "address": "0x9d59fa535102ae817da1ff4e79f0e3f538147f15",
+      "balance": "18395.678806187397821713",
+      "balanceWei": "18395678806187397821713",
+      "nonce": 159062
+    },
+    {
+      "address": "0x39c9f5fc2e114fc5185d95192853298bdca9b40d",
+      "balance": "18362.298641504597406688",
+      "balanceWei": "18362298641504597406688",
+      "nonce": 159719
+    },
+    {
+      "address": "0x47eef4a5156adf67aee39d8831419af1311eb843",
+      "balance": "18277.021140065359004327",
+      "balanceWei": "18277021140065359004327",
+      "nonce": 139286
+    },
+    {
+      "address": "0x3d2ec16cca90eccb6dda3b57a7c179c13dae0e40",
+      "balance": "18192.12992831111934571",
+      "balanceWei": "18192129928311119345710",
+      "nonce": 139190
+    },
+    {
+      "address": "0xdeabc937c246a8a36218e5a49c4db3ddc948fc1d",
+      "balance": "17496.314823623506496069",
+      "balanceWei": "17496314823623506496069",
+      "nonce": 725210
+    },
+    {
+      "address": "0x7fbc3f54df67c5c8d7af2477875207180674f3e1",
+      "balance": "17185.350066248447644487",
+      "balanceWei": "17185350066248447644487",
+      "nonce": 114329
+    },
+    {
+      "address": "0x12df2278287ab356aadf857be36756453e3a2af5",
+      "balance": "16518.1881005168325",
+      "balanceWei": "16518188100516832500000",
+      "nonce": 4798
+    },
+    {
+      "address": "0x4dc02af16cba77605e865b7e63f7b195c59e1e1a",
+      "balance": "13172.776187190599202127",
+      "balanceWei": "13172776187190599202127",
+      "nonce": 1033697
+    },
+    {
+      "address": "0x69063f63cc7ff542bc7bad1f8a01c23a7cd7d6ac",
+      "balance": "12956.201277209762633445",
+      "balanceWei": "12956201277209762633445",
+      "nonce": 11487028
+    },
+    {
+      "address": "0x53d5c4f9a2f32f0c27671340d8af93384ea93881",
+      "balance": "12935.905325803147361361",
+      "balanceWei": "12935905325803147361361",
+      "nonce": 11487566
+    },
+    {
+      "address": "0x0ccd2d945c9ccd1f9d7c8e4ce523adb0bf90228a",
+      "balance": "12472.5140623222367",
+      "balanceWei": "12472514062322236700000",
+      "nonce": 149935
+    },
+    {
+      "address": "0xa70bd5520b1bc5562c2fce66219632a0bbc4ac9a",
+      "balance": "10298.572717154372613681",
+      "balanceWei": "10298572717154372613681",
+      "nonce": 227901
+    },
+    {
+      "address": "0x54dc46bc430ca9416657a1bb723ded9b68bdab3b",
+      "balance": "9789.545201908",
+      "balanceWei": "9789545201908000000000",
+      "nonce": 10
+    },
+    {
+      "address": "0x4364bb8b8d4448318d866e0c9216b8218c06c79b",
+      "balance": "7678.736440909752548463",
+      "balanceWei": "7678736440909752548463",
+      "nonce": 26757
+    },
+    {
+      "address": "0xc37bafd03a9c79ca3204fea99d98f6dfa9db7010",
+      "balance": "7623.589418795936539681",
+      "balanceWei": "7623589418795936539681",
+      "nonce": 4763
+    },
+    {
+      "address": "0xa62b54ffe2947446e29f5494042614c00df9ad81",
+      "balance": "7371.78052720176984",
+      "balanceWei": "7371780527201769840000",
+      "nonce": 95381
+    },
+    {
+      "address": "0x3f2b7ee994fc0448b06215bff098f29c6b73cb54",
+      "balance": "7175.0429590005846941",
+      "balanceWei": "7175042959000584694100",
+      "nonce": 3529
+    },
+    {
+      "address": "0x91dab005cd3a06cb355fd760d391c9f28a6a2813",
+      "balance": "5830.89761088086782916",
+      "balanceWei": "5830897610880867829160",
+      "nonce": 74618
+    },
+    {
+      "address": "0x09748ec2bb6a4df6bd217abf8d5d761f6b6172a8",
+      "balance": "5746.877345680573269812",
+      "balanceWei": "5746877345680573269812",
+      "nonce": 84848
+    },
+    {
+      "address": "0xd4e39c1759e42dd77a71ac0d1c8ca61958e6bd38",
+      "balance": "5499.63519031627008934",
+      "balanceWei": "5499635190316270089340",
+      "nonce": 14149
+    },
+    {
+      "address": "0x6c33efda3a3031765065af7666c2dbfaf59b2b7c",
+      "balance": "5080.881171401645921449",
+      "balanceWei": "5080881171401645921449",
+      "nonce": 5285
+    },
+    {
+      "address": "0x0f06cef82777ac827b2a79d93e95a77e40669a2f",
+      "balance": "4506.894029080057557193",
+      "balanceWei": "4506894029080057557193",
+      "nonce": 169573
+    },
+    {
+      "address": "0x9f1f865880873d0862cc7f8cf4166981f491abc0",
+      "balance": "3744.65349279322938",
+      "balanceWei": "3744653492793229380000",
+      "nonce": 524121
+    },
+    {
+      "address": "0xc27456287a82aa6a56e3bd1c750ce1a5fd40f23a",
+      "balance": "3404.173587735904467613",
+      "balanceWei": "3404173587735904467613",
+      "nonce": 181705
+    },
+    {
+      "address": "0x925a732a6a2495d5d38348a0c353d2bf824d04e4",
+      "balance": "3319.523694773236356748",
+      "balanceWei": "3319523694773236356748",
+      "nonce": 50713
+    },
+    {
+      "address": "0x0a5a4545f4f44b179c16657f42cde00128ff6298",
+      "balance": "3217.1576128075215",
+      "balanceWei": "3217157612807521500000",
+      "nonce": 243610
+    },
+    {
+      "address": "0xccfaa5a35913a2d79b2a3f15c92fe470d733a6a3",
+      "balance": "3197.797595368927158767",
+      "balanceWei": "3197797595368927158767",
+      "nonce": 2890
+    },
+    {
+      "address": "0x1d917a87f111ede27b846815ea68ec88588b600c",
+      "balance": "3033.506048207148449561",
+      "balanceWei": "3033506048207148449561",
+      "nonce": 4650
+    },
+    {
+      "address": "0x000027655cf662254aae26e11371435fcfc1f077",
+      "balance": "2992.904030707110787112",
+      "balanceWei": "2992904030707110787112",
+      "nonce": 2858884
+    },
+    {
+      "address": "0xe1aa0010b4c25f38a7c8a724fdd79c6e8ce543fe",
+      "balance": "2862.4922457268147",
+      "balanceWei": "2862492245726814700000",
+      "nonce": 788985
+    },
+    {
+      "address": "0x8626d14d576cbc3d03ba6d8f154232e5a7ad6a54",
+      "balance": "2800.000432600000065802",
+      "balanceWei": "2800000432600000065802",
+      "nonce": 75
+    },
+    {
+      "address": "0xe349e848902ba2d1324144abdc53df62fec89c3b",
+      "balance": "2786.128788451903564833",
+      "balanceWei": "2786128788451903564833",
+      "nonce": 511553
+    },
+    {
+      "address": "0x8538c1385208e5ce20a8329a0fcdad3f7a62614e",
+      "balance": "2603.3476217327366",
+      "balanceWei": "2603347621732736600000",
+      "nonce": 1018497
+    },
+    {
+      "address": "0x1daa4f9e8f68b71541ed4eb08f496c8e591a6bb5",
+      "balance": "2328.053463664909201228",
+      "balanceWei": "2328053463664909201228",
+      "nonce": 8704
+    },
+    {
+      "address": "0x273bd75f66e9f73f8d6e2ec66b8c04fe40766677",
+      "balance": "2303.640942404272339569",
+      "balanceWei": "2303640942404272339569",
+      "nonce": 342
+    },
+    {
+      "address": "0x9452ed6da616783786c6d8aaf73047ecad126c57",
+      "balance": "2065.689785250569285604",
+      "balanceWei": "2065689785250569285604",
+      "nonce": 91326
+    },
+    {
+      "address": "0x4c190ffe933c5a460a781f7837c7803048065631",
+      "balance": "1911.506419694216583928",
+      "balanceWei": "1911506419694216583928",
+      "nonce": 31444
+    },
+    {
+      "address": "0x5c4ec8d4fc6e74f8a7a6df6d36017eeffff9301f",
+      "balance": "1896.1872501762641308",
+      "balanceWei": "1896187250176264130800",
+      "nonce": 86701411
+    },
+    {
+      "address": "0xf64b5654208f8e0fc532efb6b276b6bf4490c3f7",
+      "balance": "1783.298227063861418802",
+      "balanceWei": "1783298227063861418802",
+      "nonce": 17122
+    },
+    {
+      "address": "0x661d1534214ca4bba95d6273c4f2c69d8f083926",
+      "balance": "1725.695709263900819332",
+      "balanceWei": "1725695709263900819332",
+      "nonce": 8560
+    },
+    {
+      "address": "0x0000b6bee131114a024b9d5ae7ab54d0899e0ec2",
+      "balance": "1655.145934348365774635",
+      "balanceWei": "1655145934348365774635",
+      "nonce": 257590
+    },
+    {
+      "address": "0x00005c0ffabadc1a88e05691fb3e59093abed6f8",
+      "balance": "1486.818057186789437335",
+      "balanceWei": "1486818057186789437335",
+      "nonce": 259415
+    },
+    {
+      "address": "0xbfd83659ac93cfeb1e739008b38b4ade79e57646",
+      "balance": "1444.494410290142950779",
+      "balanceWei": "1444494410290142950779",
+      "nonce": 102620
+    },
+    {
+      "address": "0x0000236b6633471b750e1e263ddc8d5c9b37c091",
+      "balance": "1433.974722107998016586",
+      "balanceWei": "1433974722107998016586",
+      "nonce": 412090
+    },
+    {
+      "address": "0xbb3449a1c0d820fdf0c94b40b609bd17ab63ccb8",
+      "balance": "1420.188370581993547109",
+      "balanceWei": "1420188370581993547109",
+      "nonce": 207593
+    },
+    {
+      "address": "0x02d23fed44d9e14deb37b8e45c667081304155ba",
+      "balance": "1382.701754097367944667",
+      "balanceWei": "1382701754097367944667",
+      "nonce": 177424
+    },
+    {
+      "address": "0x043842dd1bb056f4486c1a1f0720f05b9bd43b5b",
+      "balance": "1347.170637300444121469",
+      "balanceWei": "1347170637300444121469",
+      "nonce": 174461
+    },
+    {
+      "address": "0x46d2af115da00fe0357f00a74a99fb235c1b7b3d",
+      "balance": "1326.924160376914970548",
+      "balanceWei": "1326924160376914970548",
+      "nonce": 97090
+    },
+    {
+      "address": "0xf8336d130fc18cb63907f697ff26fb421e49258d",
+      "balance": "1312.99298056953142456",
+      "balanceWei": "1312992980569531424560",
+      "nonce": 177381
+    },
+    {
+      "address": "0xbb34920bbd11eec19ff78265e9bee354d89e4e26",
+      "balance": "1276.104440152115595929",
+      "balanceWei": "1276104440152115595929",
+      "nonce": 207522
+    },
+    {
+      "address": "0x5cea2e2038399abbf4452032462ca8b3c85f2e1e",
+      "balance": "1248.599901495722232517",
+      "balanceWei": "1248599901495722232517",
+      "nonce": 174479
+    },
+    {
+      "address": "0xdfd05b97d6ecd95eb909c77108db123ae4ff6ce0",
+      "balance": "1245.259600202048988501",
+      "balanceWei": "1245259600202048988501",
+      "nonce": 174304
+    },
+    {
+      "address": "0xbb343e1ccc9709c0cf11d93335b003f34c20eff5",
+      "balance": "1232.418686303987682538",
+      "balanceWei": "1232418686303987682538",
+      "nonce": 207808
+    },
+    {
+      "address": "0x5ef28a43ec9bdfda377676bac53030c3a4ba52d2",
+      "balance": "1228.126187835746137555",
+      "balanceWei": "1228126187835746137555",
+      "nonce": 177677
+    },
+    {
+      "address": "0xfce80ac1524dfe741bc47a353cb034b32347c257",
+      "balance": "1040.056447433090136911",
+      "balanceWei": "1040056447433090136911",
+      "nonce": 15379
+    },
+    {
+      "address": "0xb15daac521a9c6e936b39dac2ee9f65b495ea795",
+      "balance": "844.98455813416059051",
+      "balanceWei": "844984558134160590510",
+      "nonce": 16016
+    },
+    {
+      "address": "0x31bb116adecbf73dd95c9545d579bab2d098f608",
+      "balance": "796.428677838241069237",
+      "balanceWei": "796428677838241069237",
+      "nonce": 43243
+    },
+    {
+      "address": "0x629e6753985e39b3379fe282be4d4ce023777e25",
+      "balance": "757.449933212277285815",
+      "balanceWei": "757449933212277285815",
+      "nonce": 8437
+    },
+    {
+      "address": "0xcacea6d9034f5e376d13006271fe94ceb0e3e72d",
+      "balance": "684.300766685470676337",
+      "balanceWei": "684300766685470676337",
+      "nonce": 350040
+    },
+    {
+      "address": "0x7bbb298a2ba036a8f6a90c76a4d6eef2837e53e9",
+      "balance": "677.772354051337095502",
+      "balanceWei": "677772354051337095502",
+      "nonce": 424
+    },
+    {
+      "address": "0xd256f631b002c11378559dc0973a20e9bc660667",
+      "balance": "641.182552253220048754",
+      "balanceWei": "641182552253220048754",
+      "nonce": 43065
+    },
+    {
+      "address": "0x3a3606f2b65bbc4855ce64465a29ee599f1cbcf8",
+      "balance": "610.610225655475459542",
+      "balanceWei": "610610225655475459542",
+      "nonce": 43072
+    },
+    {
+      "address": "0x4337a0bcc94e7bf70580dde100588ce7490bb251",
+      "balance": "599.3584910328",
+      "balanceWei": "599358491032800000000",
+      "nonce": 44
+    },
+    {
+      "address": "0x43378b7d82f5ee88d85f5c0972baf6091a0a4efb",
+      "balance": "599.3386424064",
+      "balanceWei": "599338642406400000000",
+      "nonce": 46
+    },
+    {
+      "address": "0xbfcd954039afa2c9dd7a68bd8e6a8c9ca318c638",
+      "balance": "598.811299161733608428",
+      "balanceWei": "598811299161733608428",
+      "nonce": 7883
+    },
+    {
+      "address": "0x82361064b15396617322abae3a7e617bf7779007",
+      "balance": "597.312616576860023",
+      "balanceWei": "597312616576860023000",
+      "nonce": 21107
+    },
+    {
+      "address": "0x28da9fb500d132686ba5904068a9f5ebdf63f8d9",
+      "balance": "570.50686746418501754",
+      "balanceWei": "570506867464185017540",
+      "nonce": 166578
+    },
+    {
+      "address": "0xd03f1442ec5899b287caa0839eac1465e9819afd",
+      "balance": "540.21244104226320666",
+      "balanceWei": "540212441042263206660",
+      "nonce": 40946
+    },
+    {
+      "address": "0xaab926db9d30f2c1099cabbce74c33f9c49626ee",
+      "balance": "471.409134348157375369",
+      "balanceWei": "471409134348157375369",
+      "nonce": 4656271
+    },
+    {
+      "address": "0x14f563621741bf06c55c6f3e712e02ad9bbffed6",
+      "balance": "466.512226596849574711",
+      "balanceWei": "466512226596849574711",
+      "nonce": 2563
+    },
+    {
+      "address": "0x28f5e6d752de573d3bb447466e415d34a5c9e149",
+      "balance": "465.096479181328685708",
+      "balanceWei": "465096479181328685708",
+      "nonce": 2317
+    },
+    {
+      "address": "0x50174919350fd2944439ba719488b78ec4be9357",
+      "balance": "464.056366646064504198",
+      "balanceWei": "464056366646064504198",
+      "nonce": 707
+    }
+  ]
+}

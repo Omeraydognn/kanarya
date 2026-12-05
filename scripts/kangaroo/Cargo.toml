@@ -1,0 +1,15 @@
+[package]
+name = "kangaroo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hex = "0.4.3"
+k256 = { version = "0.13", features = ["arithmetic", "expose-field"] }
+num_cpus = "1.17.0"
+rand = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
